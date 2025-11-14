@@ -1,0 +1,22 @@
+# Excluded Names Configuration
+# 
+# Add names (one per line) of people you want to exclude from Slack reports.
+# These names will still appear in your local terminal output but will be
+# filtered out when posting to Slack.
+#
+# Use cases:
+# - Managers who don't need to submit timesheets
+# - Stakeholders or observers on the project
+# - People with special timesheet arrangements
+#
+# Instructions:
+# 1. Copy this file to: excluded_names.txt
+# 2. Add names exactly as they appear in Harvest (one per line)
+# 3. Lines starting with # are comments and will be ignored
+# 4. Empty lines are ignored
+#
+# Example:
+# John Manager
+# Jane Stakeholder
+# Bob Observer
+
